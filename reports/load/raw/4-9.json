@@ -1,0 +1,583 @@
+{
+  "measurement": {
+    "mode": "baseline",
+    "concurrency": 4,
+    "number": 9,
+    "user_id": "alice",
+    "message": "Проверь, есть ли сейчас сбои при загрузке файлов.",
+    "request_id": "cd2939be984642188e4c50513245c0a3",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2356.157,
+    "client_duration_ms": 4803.081,
+    "server_ttft_ms": 2346.814,
+    "server_duration_ms": 4791.434
+  },
+  "request": {
+    "http_status": 200,
+    "response": {
+      "request_id": "cd2939be984642188e4c50513245c0a3",
+      "status": "completed",
+      "dialog_id": "load-4-9",
+      "answer": "В текущий момент наблюдается деградация сервиса загрузки файлов в регионе eu. Проблема влияет на время загрузки, но данные не теряются. Подробности — в инциденте INC-17.",
+      "proposal": null,
+      "tools": [
+        "get_account",
+        "get_service_status"
+      ]
+    },
+    "request_id": "cd2939be984642188e4c50513245c0a3",
+    "ttft_ms": 2356.157,
+    "duration_ms": 4803.081,
+    "events": [
+      {
+        "event": "start",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "status": "running",
+          "dialog_id": "load-4-9",
+          "mode": "baseline"
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "step": 1
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "step": 1,
+          "name": "get_account",
+          "ok": true
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "step": 1,
+          "name": "get_service_status",
+          "ok": true
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "step": 2
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "В"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " текущ"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ий"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " момент"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " наб"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "люд"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ается"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " д"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ег"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "рад"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ация"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " сервис"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "а"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " заг"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "руз"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ки"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " файл"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ов"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " в"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " рег"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "и"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "он"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "е"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " eu"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "."
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " Пр"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "об"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "лем"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "а"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " влия"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ет"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " на"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " время"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " заг"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "руз"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ки"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": ","
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " но"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " данные"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " не"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " тер"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "я"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ются"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "."
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " Под"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "роб"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ности"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " —"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " в"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " ин"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ци"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "д"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "ент"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "е"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": " INC"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "-"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "1"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "7"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "text": "."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "cd2939be984642188e4c50513245c0a3",
+          "status": "completed",
+          "dialog_id": "load-4-9",
+          "answer": "В текущий момент наблюдается деградация сервиса загрузки файлов в регионе eu. Проблема влияет на время загрузки, но данные не теряются. Подробности — в инциденте INC-17.",
+          "proposal": null,
+          "tools": [
+            "get_account",
+            "get_service_status"
+          ]
+        }
+      }
+    ],
+    "stream_text": "В текущий момент наблюдается деградация сервиса загрузки файлов в регионе eu. Проблема влияет на время загрузки, но данные не теряются. Подробности — в инциденте INC-17.",
+    "trace": {
+      "request_id": "cd2939be984642188e4c50513245c0a3",
+      "dialog_id": "load-4-9",
+      "kind": "chat",
+      "mode": "baseline",
+      "status": "completed",
+      "config_version": "agent-v1.5 / rag-v1",
+      "trace": [
+        {
+          "mode": "baseline",
+          "event": "config",
+          "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+          "rag_version": "rag-v1",
+          "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+          "agent_version": "agent-v1.5",
+          "corpus_sha256": [
+            "53b5068cdef8dfae4221140ebe5e4da90d51d3bb24eaafd7b0a666dba11e15d8"
+          ],
+          "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        },
+        {
+          "event": "memory",
+          "selected": []
+        },
+        {
+          "step": 1,
+          "event": "llm",
+          "duration_ms": 2200.192
+        },
+        {
+          "name": "get_account",
+          "event": "policy",
+          "reason": "status_requires_account"
+        },
+        {
+          "name": "get_account",
+          "step": 1,
+          "event": "tool",
+          "origin": "policy",
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "tenant_id": "aurora",
+            "storage_used_gib": 480.0,
+            "storage_limit_gib": 500.0
+          },
+          "reused": false,
+          "arguments": {},
+          "duration_ms": 31.686
+        },
+        {
+          "name": "get_service_status",
+          "step": 1,
+          "event": "tool",
+          "origin": "model",
+          "result": {
+            "region": "eu",
+            "status": "degraded",
+            "service_id": "upload",
+            "description": "Увеличено время загрузки файлов; потери данных не обнаружено.",
+            "incident_id": "INC-17"
+          },
+          "reused": false,
+          "arguments": {
+            "service_id": "upload"
+          },
+          "duration_ms": 31.372
+        },
+        {
+          "step": 2,
+          "event": "llm",
+          "duration_ms": 2523.592
+        }
+      ],
+      "duration_ms": 4791.434,
+      "ttft_ms": 2346.814,
+      "error": null
+    }
+  }
+}

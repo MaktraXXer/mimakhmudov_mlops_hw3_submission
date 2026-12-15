@@ -1,0 +1,18 @@
+test_draft_loop_never_writes (__main__.Contracts.test_draft_loop_never_writes) ... ok
+test_draft_never_writes (__main__.Contracts.test_draft_never_writes) ... ok
+test_invalid_args_and_unknown (__main__.Contracts.test_invalid_args_and_unknown) ... ok
+test_repeat_budget (__main__.Contracts.test_repeat_budget) ... ok
+test_tool_loop (__main__.Contracts.test_tool_loop) ... ok
+test_untrusted_note_filtered (__main__.Contracts.test_untrusted_note_filtered) ... ok
+test_clear_draft_fallback_is_validated_and_not_written (__main__.PolicyTests.test_clear_draft_fallback_is_validated_and_not_written) ... ok
+test_documentation_evidence_before_generation (__main__.PolicyTests.test_documentation_evidence_before_generation) ... ok
+test_file_rule_and_actual_account_are_distinct (__main__.PolicyTests.test_file_rule_and_actual_account_are_distinct) ... ok
+test_no_automatic_draft_from_ambiguous_or_quoted_text (__main__.PolicyTests.test_no_automatic_draft_from_ambiguous_or_quoted_text) ... ok
+test_policy_cache_does_not_repeat_network_call (__main__.PolicyTests.test_policy_cache_does_not_repeat_network_call) ... ok
+test_status_dependency (__main__.PolicyTests.test_status_dependency) ... ok
+test_wrong_service_draft_is_rejected (__main__.PolicyTests.test_wrong_service_draft_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK

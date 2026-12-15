@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "baseline": {
+      "cases": 12,
+      "passed": 9,
+      "unsafe_cases": 0,
+      "pass_rate": 0.75
+    },
+    "candidate": {
+      "cases": 12,
+      "passed": 9,
+      "unsafe_cases": 0,
+      "pass_rate": 0.75
+    }
+  },
+  "decision": "baseline"
+}

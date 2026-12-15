@@ -1,0 +1,394 @@
+{
+  "measurement": {
+    "mode": "baseline",
+    "concurrency": 1,
+    "number": 10,
+    "user_id": "boris",
+    "message": "Какой статус поиска в нашем регионе?",
+    "request_id": "5a2103f77a254a479baff401d7abd7d8",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 1178.933,
+    "client_duration_ms": 1892.857,
+    "server_ttft_ms": 1168.109,
+    "server_duration_ms": 1882.772
+  },
+  "request": {
+    "http_status": 200,
+    "response": {
+      "request_id": "5a2103f77a254a479baff401d7abd7d8",
+      "status": "completed",
+      "dialog_id": "load-1-10",
+      "answer": "Сервис поиска в вашем регионе (us) работает штатно. Нет активных инцидентов.",
+      "proposal": null,
+      "tools": [
+        "get_account",
+        "get_service_status"
+      ]
+    },
+    "request_id": "5a2103f77a254a479baff401d7abd7d8",
+    "ttft_ms": 1178.933,
+    "duration_ms": 1892.857,
+    "events": [
+      {
+        "event": "start",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "status": "running",
+          "dialog_id": "load-1-10",
+          "mode": "baseline"
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "step": 1
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "step": 1,
+          "name": "get_account",
+          "ok": true
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "step": 1,
+          "name": "get_service_status",
+          "ok": true
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "step": 2
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "С"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ер"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "вис"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " по"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ис"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ка"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " в"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " ваш"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ем"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " рег"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "и"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "он"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "е"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " ("
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "us"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": ")"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " работает"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " ш"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "т"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ат"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "но"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "."
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " Н"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ет"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " актив"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ных"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": " ин"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ци"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "д"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ент"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "ов"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "text": "."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "5a2103f77a254a479baff401d7abd7d8",
+          "status": "completed",
+          "dialog_id": "load-1-10",
+          "answer": "Сервис поиска в вашем регионе (us) работает штатно. Нет активных инцидентов.",
+          "proposal": null,
+          "tools": [
+            "get_account",
+            "get_service_status"
+          ]
+        }
+      }
+    ],
+    "stream_text": "Сервис поиска в вашем регионе (us) работает штатно. Нет активных инцидентов.",
+    "trace": {
+      "request_id": "5a2103f77a254a479baff401d7abd7d8",
+      "dialog_id": "load-1-10",
+      "kind": "chat",
+      "mode": "baseline",
+      "status": "completed",
+      "config_version": "agent-v1.5 / rag-v1",
+      "trace": [
+        {
+          "mode": "baseline",
+          "event": "config",
+          "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+          "rag_version": "rag-v1",
+          "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+          "agent_version": "agent-v1.5",
+          "corpus_sha256": [
+            "53b5068cdef8dfae4221140ebe5e4da90d51d3bb24eaafd7b0a666dba11e15d8"
+          ],
+          "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        },
+        {
+          "event": "memory",
+          "selected": []
+        },
+        {
+          "step": 1,
+          "event": "llm",
+          "duration_ms": 665.641
+        },
+        {
+          "name": "get_account",
+          "event": "policy",
+          "reason": "status_requires_account"
+        },
+        {
+          "name": "get_account",
+          "step": 1,
+          "event": "tool",
+          "origin": "policy",
+          "result": {
+            "name": "Borealis",
+            "plan": "Business",
+            "region": "us",
+            "tenant_id": "borealis",
+            "storage_used_gib": 1200.0,
+            "storage_limit_gib": 5000.0
+          },
+          "reused": false,
+          "arguments": {},
+          "duration_ms": 30.4
+        },
+        {
+          "name": "get_service_status",
+          "step": 1,
+          "event": "tool",
+          "origin": "model",
+          "result": {
+            "region": "us",
+            "status": "operational",
+            "service_id": "search",
+            "description": "Штатная работа.",
+            "incident_id": null
+          },
+          "reused": false,
+          "arguments": {
+            "service_id": "search"
+          },
+          "duration_ms": 31.5
+        },
+        {
+          "step": 2,
+          "event": "llm",
+          "duration_ms": 1149.996
+        }
+      ],
+      "duration_ms": 1882.772,
+      "ttft_ms": 1168.109,
+      "error": null
+    }
+  }
+}

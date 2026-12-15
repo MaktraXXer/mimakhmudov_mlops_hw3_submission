@@ -1,0 +1,14 @@
+{
+  "version": "agent-v1.5",
+  "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+  "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+  "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "temperature": 0,
+  "num_ctx": 8192,
+  "num_predict": 350,
+  "max_steps": 6,
+  "max_tool_calls": 8,
+  "request_timeout_seconds": 180,
+  "history_messages": 8,
+  "memory_top_k": 3
+}

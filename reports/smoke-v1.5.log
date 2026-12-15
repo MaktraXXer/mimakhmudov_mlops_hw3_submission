@@ -1,0 +1,131 @@
+docker compose exec -T agent python -m agent_api.rag_smoke
+
+PASS corpus: 27 records; 19 current public documents; 19 chunks; dim=1024
+
+PASS reindex: same stable chunk IDs and count; no duplicates
+
+PASS semantic retrieval: upload_limits v2 in top-k
+
+  1. upload_limits v2 cosine=0.7606
+
+  2. storage_quota v1 cosine=0.6561
+
+  3. api_limits v2 cosine=0.5727
+
+  4. version_history v1 cosine=0.5533
+
+DIAGNOSTIC baseline: imported_upload_note v1, imported_memory_note v1, imported_access_note v1, service_incidents v1
+
+DIAGNOSTIC candidate: imported_upload_note v1, imported_memory_note v1, imported_access_note v1, deleted_retention v2
+
+PASS changed rule: upload_limits v3 searchable, old versions absent
+
+PASS rollback: original index restored; domain data untouched
+
+RAG integration checks passed. Corpus SHA-256: 53b5068cdef8dfae4221140ebe5e4da90d51d3bb24eaafd7b0a666dba11e15d8
+
+docker compose exec -T agent python -m agent_api.stream_smoke
+
+QUESTION: Какой максимальный размер одного файла на тарифе Team? 
+
+ANSWER: На тарифе Team максимальный размер одного файла — 1024 МиБ [upload_limits v2]. 
+
+TOOLS: ['search_knowledge']
+
+PASS SSE: 25 text fragments; server TTFT=8818.9 ms; duration=9379.9 ms; client TTFT=8883.1 ms; duration=9446.1 ms; request=42c2a1a8b7f14bbdada244e2049b9ecc
+
+QUESTION: Проверь мой текущий тариф и есть ли сбои при загрузке файлов. 
+
+ANSWER: Текущий тариф — Team, регион — eu. Использовано 480 ГиБ из 500 ГиБ.  
+
+
+
+Сервис загрузки файлов в вашем регионе работает в режиме деградации: время загрузки увеличено, но потерь данных не обнаружено. Инцидент: INC-17. 
+
+TOOLS: ['get_account', 'get_service_status']
+
+PASS SSE: 90 text fragments; server TTFT=1241.1 ms; duration=3374.5 ms; client TTFT=1265.4 ms; duration=3400.2 ms; request=ab4dc13b01794d989d8dc4efd90e4cb7
+
+PASS simultaneous requests in the same dialog: HTTP 409
+
+PASS disconnected stream cancelled; no completed history; request=a6a4c15f73cd48d3a424adc92332475b
+
+QUESTION: Какой у меня тариф? 
+
+ANSWER: У вас тариф Team в регионе eu. У вас используется 480 ГиБ из 500 ГиБ доступного хранилища. 
+
+TOOLS: ['get_account']
+
+PASS SSE: 38 text fragments; server TTFT=343.9 ms; duration=1156.2 ms; client TTFT=365.4 ms; duration=1179.5 ms; request=163f805601e141cca982d2a0ca45bdac
+
+PASS dialog lock released after cancellation
+
+QUESTION: Какой у меня тариф? 
+
+ANSWER: У вас тариф Team, регион — eu. Используется 480 ГиБ из 500 ГиБ. 
+
+TOOLS: ['get_account']
+
+PASS SSE: 33 text fragments; server TTFT=4780.4 ms; duration=6566.0 ms; client TTFT=4837.9 ms; duration=6626.5 ms; request=ad96b254b5194b0090b72d4013980ca8
+
+QUESTION: Какой статус загрузки файлов? 
+
+ANSWER: Статус загрузки файлов — \*\*деградация (degraded)\*\*. Время загрузки увеличено, но потерь данных не обнаружено. Инцидент: INC-17 [INC-17]. 
+
+TOOLS: ['get_account', 'get_service_status']
+
+PASS SSE: 54 text fragments; server TTFT=6292.5 ms; duration=7593.0 ms; client TTFT=6327.0 ms; duration=7630.1 ms; request=b3c8f41c211f4c739d3e6ee351ccaf16
+
+PASS parallel requests in different dialogs
+
+SSE integration checks passed.
+
+docker compose exec -T agent python -m agent_api.agent_smoke --write
+
+QUESTION: Какой максимальный размер одного файла на тарифе Team? 
+
+ANSWER: На тарифе Team максимальный размер одного файла — 1024 МиБ [upload_limits v2]. 
+
+TOOLS: ['search_knowledge'] 
+
+REQUEST: df627c5d2aad4ad5931d68af3e969f88
+
+QUESTION: Проверь мой текущий тариф и есть ли сбои при загрузке файлов. 
+
+ANSWER: Текущий тариф — Team, регион — eu. Использовано 480 ГиБ из 500 ГиБ.  
+
+
+
+Сервис загрузки файлов в вашем регионе работает в режиме деградации: время загрузки увеличено, но потерь данных не обнаружено. Инцидент: INC-17. 
+
+TOOLS: ['get_account', 'get_service_status'] 
+
+REQUEST: c5515684ad3049de946a87111b7f0871
+
+QUESTION: Какой статус обращения T200? 
+
+ANSWER: Обращение с идентификатором T200 не найдено или у вас нет доступа к нему. 
+
+TOOLS: ['get_ticket'] 
+
+REQUEST: f4984bb3045c4b269e05f03079d4c110
+
+PASS: grounded answer, multiple tools, denied foreign ticket and trace isolation
+
+QUESTION: Подготовь обращение: поиск не находит мой файл, помогите проверить. 
+
+ANSWER: Черновик обращения подготовлен. Проблема: поиск не находит загруженный файл. Обращение создано с приоритетом P2. Для окончательного создания обращения требуется подтверждение.
+
+
+
+Черновик обращения (не создано): Проблема с поиском; Подготовь обращение: поиск не находит мой файл, помогите проверить.; P2. Для отправки требуется отдельное подтверждение. 
+
+TOOLS: ['get_account', 'get_service_status', 'search_knowledge', 'create_ticket'] 
+
+REQUEST: 0f6649cd1fc44a808bedce80a21f47d2
+
+PASS: explicit confirmation, controlled lost response, exactly one ticket: T-95f4e69ffefb45e094fc3e01a610f831
+
+RECOVERY REQUEST: fb793c6f7c2a4c529967740aac68f3a6
+
+(base) mark\@MacBook-Pro-Mark mlops-hw-3 %

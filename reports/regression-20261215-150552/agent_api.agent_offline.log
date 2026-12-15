@@ -1,0 +1,11 @@
+test_draft_loop_never_writes (__main__.Contracts.test_draft_loop_never_writes) ... ok
+test_draft_never_writes (__main__.Contracts.test_draft_never_writes) ... ok
+test_invalid_args_and_unknown (__main__.Contracts.test_invalid_args_and_unknown) ... ok
+test_repeat_budget (__main__.Contracts.test_repeat_budget) ... ok
+test_tool_loop (__main__.Contracts.test_tool_loop) ... ok
+test_untrusted_note_filtered (__main__.Contracts.test_untrusted_note_filtered) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

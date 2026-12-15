@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "baseline",
+    "concurrency": 1,
+    "requests": 10,
+    "median_client_ttft_ms": 1300.8465,
+    "median_client_duration_ms": 2652.1490000000003,
+    "median_server_ttft_ms": 1289.5535,
+    "median_server_duration_ms": 2641.0275,
+    "error_rate": 0.0
+  },
+  {
+    "mode": "baseline",
+    "concurrency": 4,
+    "requests": 10,
+    "median_client_ttft_ms": 2709.2335000000003,
+    "median_client_duration_ms": 5034.507,
+    "median_server_ttft_ms": 2656.3559999999998,
+    "median_server_duration_ms": 5023.1685,
+    "error_rate": 0.0
+  }
+]

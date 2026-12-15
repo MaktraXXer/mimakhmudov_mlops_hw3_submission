@@ -1,0 +1,12 @@
+test_asgi_disconnect_cancels_worker_and_does_not_save_history (__main__.StreamTests.test_asgi_disconnect_cancels_worker_and_does_not_save_history) ... ok
+test_async_tools_validate_before_network_and_draft_never_writes (__main__.StreamTests.test_async_tools_validate_before_network_and_draft_never_writes) ... ok
+test_completed_ttft_and_history (__main__.StreamTests.test_completed_ttft_and_history) ... ok
+test_incomplete_stream_rejected (__main__.StreamTests.test_incomplete_stream_rejected) ... ok
+test_real_chunks_not_buffered_and_tool_calls_accumulated (__main__.StreamTests.test_real_chunks_not_buffered_and_tool_calls_accumulated) ... ok
+test_sse_framing (__main__.StreamTests.test_sse_framing) ... ok
+test_timeout_without_text_has_no_ttft_or_history (__main__.StreamTests.test_timeout_without_text_has_no_ttft_or_history) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.040s
+
+OK

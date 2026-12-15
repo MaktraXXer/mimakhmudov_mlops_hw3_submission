@@ -1,0 +1,73 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg16
+    environment:
+      POSTGRES_DB: ${NIMBUS_DB:-nimbus}
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql/001_init.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "nimbus", "-d", "${NIMBUS_DB:-nimbus}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  domain:
+    build:
+      context: .
+      dockerfile: domain_api/Dockerfile
+    environment:
+      PGHOST: db
+      PGPORT: '5432'
+      PGDATABASE: ${NIMBUS_DB:-nimbus}
+      PGUSER: nimbus
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      DOMAIN_API_KEY: ${DOMAIN_API_KEY:?Run python3 tools/setup_env.py first}
+      TOKEN_ALICE: ${TOKEN_ALICE:?Run python3 tools/setup_env.py first}
+      TOKEN_ANTON: ${TOKEN_ANTON:?Run python3 tools/setup_env.py first}
+      TOKEN_OLGA: ${TOKEN_OLGA:?Run python3 tools/setup_env.py first}
+      TOKEN_BORIS: ${TOKEN_BORIS:?Run python3 tools/setup_env.py first}
+      DOMAIN_TEST_FAULTS: '1'
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  agent:
+    build:
+      context: .
+      dockerfile: agent_api/Dockerfile
+    environment:
+      PGHOST: db
+      PGPORT: '5432'
+      PGDATABASE: ${NIMBUS_DB:-nimbus}
+      PGUSER: nimbus
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      DOMAIN_BASE_URL: http://domain:8000
+      DOMAIN_API_KEY: ${DOMAIN_API_KEY:?Run python3 tools/setup_env.py first}
+      TOKEN_ALICE: ${TOKEN_ALICE:?Run python3 tools/setup_env.py first}
+      TOKEN_ANTON: ${TOKEN_ANTON:?Run python3 tools/setup_env.py first}
+      TOKEN_OLGA: ${TOKEN_OLGA:?Run python3 tools/setup_env.py first}
+      TOKEN_BORIS: ${TOKEN_BORIS:?Run python3 tools/setup_env.py first}
+    depends_on:
+      db:
+        condition: service_healthy
+      domain:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${AGENT_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pgdata:

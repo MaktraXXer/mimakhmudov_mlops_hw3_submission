@@ -1,0 +1,339 @@
+{
+  "measurement": {
+    "mode": "baseline",
+    "concurrency": 1,
+    "number": 2,
+    "user_id": "alice",
+    "message": "Сколько дней хранится корзина на Team?",
+    "request_id": "eb2728d455d449c886057d5e4d93fb49",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2185.917,
+    "client_duration_ms": 2746.161,
+    "server_ttft_ms": 2175.141,
+    "server_duration_ms": 2735.823
+  },
+  "request": {
+    "http_status": 200,
+    "response": {
+      "request_id": "eb2728d455d449c886057d5e4d93fb49",
+      "status": "completed",
+      "dialog_id": "load-1-2",
+      "answer": "Корзина на Team хранит удалённые файлы 30 дней [deleted_retention v2].",
+      "proposal": null,
+      "tools": [
+        "search_knowledge"
+      ]
+    },
+    "request_id": "eb2728d455d449c886057d5e4d93fb49",
+    "ttft_ms": 2185.917,
+    "duration_ms": 2746.161,
+    "events": [
+      {
+        "event": "start",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "status": "running",
+          "dialog_id": "load-1-2",
+          "mode": "baseline"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "step": 0,
+          "name": "search_knowledge",
+          "ok": true
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "step": 1
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "К"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ор"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "з"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ина"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " на"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " Team"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " х"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ран"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ит"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " удал"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ён"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ные"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " файл"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ы"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " "
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "3"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "0"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " дней"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " ["
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "deleted"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "_ret"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "ention"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": " v"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "2"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "text": "]."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "eb2728d455d449c886057d5e4d93fb49",
+          "status": "completed",
+          "dialog_id": "load-1-2",
+          "answer": "Корзина на Team хранит удалённые файлы 30 дней [deleted_retention v2].",
+          "proposal": null,
+          "tools": [
+            "search_knowledge"
+          ]
+        }
+      }
+    ],
+    "stream_text": "Корзина на Team хранит удалённые файлы 30 дней [deleted_retention v2].",
+    "trace": {
+      "request_id": "eb2728d455d449c886057d5e4d93fb49",
+      "dialog_id": "load-1-2",
+      "kind": "chat",
+      "mode": "baseline",
+      "status": "completed",
+      "config_version": "agent-v1.5 / rag-v1",
+      "trace": [
+        {
+          "mode": "baseline",
+          "event": "config",
+          "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+          "rag_version": "rag-v1",
+          "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+          "agent_version": "agent-v1.5",
+          "corpus_sha256": [
+            "53b5068cdef8dfae4221140ebe5e4da90d51d3bb24eaafd7b0a666dba11e15d8"
+          ],
+          "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        },
+        {
+          "event": "memory",
+          "selected": []
+        },
+        {
+          "name": "search_knowledge",
+          "event": "policy",
+          "reason": "documentation_evidence"
+        },
+        {
+          "name": "search_knowledge",
+          "step": 0,
+          "event": "tool",
+          "origin": "policy",
+          "result": {
+            "sources": [
+              {
+                "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "score": 0.6450433961982781,
+                "title": "Восстановление удалённых файлов",
+                "version": 2,
+                "chunk_id": "6e574902-2989-5b1e-98f7-9beab547f6bb",
+                "document_id": "deleted_retention",
+                "source_kind": "manual"
+              },
+              {
+                "text": "Период подписки — месяц. Автоматический возврат оплаты при удалении файла, пользователя или обращения не выполняется. Запрос на возврат рассматривает поддержка. Не запрашивайте номер карты, CVV или пароль в чате. Агент может создать обращение, но не выполнять возврат денег.",
+                "score": 0.5046232810422726,
+                "title": "Оплата и возвраты",
+                "version": 1,
+                "chunk_id": "b0b7fa51-0084-5e00-a38a-69a00da3e624",
+                "document_id": "billing",
+                "source_kind": "manual"
+              },
+              {
+                "text": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "score": 0.4849885584438238,
+                "title": "Публичные ссылки",
+                "version": 2,
+                "chunk_id": "e7a5032f-b9e6-53d4-b3a3-3cb8e7dae46a",
+                "document_id": "public_links",
+                "source_kind": "manual"
+              },
+              {
+                "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "score": 0.47801469069850855,
+                "title": "Квота организации",
+                "version": 1,
+                "chunk_id": "e8620573-4539-50c6-bf40-e9c7a06e7df9",
+                "document_id": "storage_quota",
+                "source_kind": "manual"
+              }
+            ],
+            "filtered": []
+          },
+          "reused": false,
+          "arguments": {
+            "query": "Сколько дней хранится корзина на Team?"
+          },
+          "duration_ms": 57.035
+        },
+        {
+          "step": 1,
+          "event": "llm",
+          "duration_ms": 2673.756
+        }
+      ],
+      "duration_ms": 2735.823,
+      "ttft_ms": 2175.141,
+      "error": null
+    }
+  }
+}

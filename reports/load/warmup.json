@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "baseline",
+    "concurrency": "warmup-1",
+    "number": 1,
+    "user_id": "alice",
+    "message": "Какой максимальный размер файла на тарифе Team?",
+    "request_id": "2fa2541d00b345f9a2d733569e4e7f80",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2349.917,
+    "client_duration_ms": 2915.019,
+    "server_ttft_ms": 2337.317,
+    "server_duration_ms": 2901.412
+  },
+  {
+    "mode": "baseline",
+    "concurrency": "warmup-1",
+    "number": 2,
+    "user_id": "alice",
+    "message": "Сколько дней хранится корзина на Team?",
+    "request_id": "1297ad85d81c4e0782ef5ca024870368",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2175.403,
+    "client_duration_ms": 2786.178,
+    "server_ttft_ms": 2166.183,
+    "server_duration_ms": 2772.686
+  },
+  {
+    "mode": "baseline",
+    "concurrency": "warmup-4",
+    "number": 1,
+    "user_id": "alice",
+    "message": "Какой максимальный размер файла на тарифе Team?",
+    "request_id": "c20cf88b4caf4d74b92e9bd1787738a0",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2412.313,
+    "client_duration_ms": 2973.445,
+    "server_ttft_ms": 2402.846,
+    "server_duration_ms": 2962.832
+  },
+  {
+    "mode": "baseline",
+    "concurrency": "warmup-4",
+    "number": 2,
+    "user_id": "alice",
+    "message": "Сколько дней хранится корзина на Team?",
+    "request_id": "4c2360b258c8478f8f9f934511c98f88",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2146.194,
+    "client_duration_ms": 2708.964,
+    "server_ttft_ms": 2136.075,
+    "server_duration_ms": 2697.935
+  }
+]

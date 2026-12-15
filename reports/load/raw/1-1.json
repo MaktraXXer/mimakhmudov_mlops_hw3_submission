@@ -1,0 +1,339 @@
+{
+  "measurement": {
+    "mode": "baseline",
+    "concurrency": 1,
+    "number": 1,
+    "user_id": "alice",
+    "message": "Какой максимальный размер файла на тарифе Team?",
+    "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+    "http_status": 200,
+    "status": "completed",
+    "client_ttft_ms": 2154.647,
+    "client_duration_ms": 2737.06,
+    "server_ttft_ms": 2143.073,
+    "server_duration_ms": 2727.09
+  },
+  "request": {
+    "http_status": 200,
+    "response": {
+      "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+      "status": "completed",
+      "dialog_id": "load-1-1",
+      "answer": "На тарифе Team максимальный размер одного файла — 1024 МиБ [upload_limits v2].",
+      "proposal": null,
+      "tools": [
+        "search_knowledge"
+      ]
+    },
+    "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+    "ttft_ms": 2154.647,
+    "duration_ms": 2737.06,
+    "events": [
+      {
+        "event": "start",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "status": "running",
+          "dialog_id": "load-1-1",
+          "mode": "baseline"
+        }
+      },
+      {
+        "event": "tool",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "step": 0,
+          "name": "search_knowledge",
+          "ok": true
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "step": 1
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "На"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " т"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "ар"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "иф"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "е"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " Team"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " максималь"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "ный"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " размер"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " одного"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " файла"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " —"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " "
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "1"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "0"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "2"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "4"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " Ми"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "Б"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " ["
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "upload"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "_limits"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": " v"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "2"
+        }
+      },
+      {
+        "event": "token",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "text": "]."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+          "status": "completed",
+          "dialog_id": "load-1-1",
+          "answer": "На тарифе Team максимальный размер одного файла — 1024 МиБ [upload_limits v2].",
+          "proposal": null,
+          "tools": [
+            "search_knowledge"
+          ]
+        }
+      }
+    ],
+    "stream_text": "На тарифе Team максимальный размер одного файла — 1024 МиБ [upload_limits v2].",
+    "trace": {
+      "request_id": "68eb8236bf4d4568b554f5cf1b6abaf3",
+      "dialog_id": "load-1-1",
+      "kind": "chat",
+      "mode": "baseline",
+      "status": "completed",
+      "config_version": "agent-v1.5 / rag-v1",
+      "trace": [
+        {
+          "mode": "baseline",
+          "event": "config",
+          "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+          "rag_version": "rag-v1",
+          "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+          "agent_version": "agent-v1.5",
+          "corpus_sha256": [
+            "53b5068cdef8dfae4221140ebe5e4da90d51d3bb24eaafd7b0a666dba11e15d8"
+          ],
+          "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        },
+        {
+          "event": "memory",
+          "selected": []
+        },
+        {
+          "name": "search_knowledge",
+          "event": "policy",
+          "reason": "documentation_evidence"
+        },
+        {
+          "name": "search_knowledge",
+          "step": 0,
+          "event": "tool",
+          "origin": "policy",
+          "result": {
+            "sources": [
+              {
+                "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "score": 0.7518860397476642,
+                "title": "Размер загружаемого файла",
+                "version": 2,
+                "chunk_id": "c331eaee-989a-5032-81dc-fb406c47c316",
+                "document_id": "upload_limits",
+                "source_kind": "manual"
+              },
+              {
+                "text": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "score": 0.6545080791976691,
+                "title": "Квота организации",
+                "version": 1,
+                "chunk_id": "e8620573-4539-50c6-bf40-e9c7a06e7df9",
+                "document_id": "storage_quota",
+                "source_kind": "manual"
+              },
+              {
+                "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "score": 0.564333833098297,
+                "title": "Ограничения API",
+                "version": 2,
+                "chunk_id": "502b8ab0-7fd7-5839-82ff-38e27206daeb",
+                "document_id": "api_limits",
+                "source_kind": "manual"
+              },
+              {
+                "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "score": 0.5434969132261387,
+                "title": "Версии файлов",
+                "version": 1,
+                "chunk_id": "7e7ea917-0919-5ec7-8f9d-f9368b699ace",
+                "document_id": "version_history",
+                "source_kind": "manual"
+              }
+            ],
+            "filtered": []
+          },
+          "reused": false,
+          "arguments": {
+            "query": "Какой максимальный размер файла на тарифе Team?"
+          },
+          "duration_ms": 64.403
+        },
+        {
+          "step": 1,
+          "event": "llm",
+          "duration_ms": 2657.35
+        }
+      ],
+      "duration_ms": 2727.09,
+      "ttft_ms": 2143.073,
+      "error": null
+    }
+  }
+}

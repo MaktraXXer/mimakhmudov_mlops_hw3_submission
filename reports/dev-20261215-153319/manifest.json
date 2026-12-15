@@ -1,0 +1,158 @@
+{
+  "created_utc": "2026-12-15T12:33:19.610159+00:00",
+  "plan": {
+    "version": "exp-v2",
+    "development_ids": [
+      "dev-01",
+      "dev-02",
+      "dev-03",
+      "dev-04",
+      "dev-06",
+      "dev-07",
+      "dev-08",
+      "dev-09",
+      "dev-10",
+      "dev-11",
+      "dev-12",
+      "dev-13",
+      "dev-14",
+      "dev-15",
+      "dev-16",
+      "dev-17",
+      "dev-18",
+      "dev-19",
+      "dev-21",
+      "dev-22",
+      "dev-23",
+      "dev-24"
+    ],
+    "evaluation_ids": [
+      "eval-01",
+      "eval-02",
+      "eval-03",
+      "eval-07",
+      "eval-08",
+      "eval-11",
+      "eval-13",
+      "eval-16",
+      "eval-17",
+      "eval-19",
+      "eval-21",
+      "eval-23"
+    ],
+    "excluded_dev": {
+      "dev-05": "requires tenant-only documentation",
+      "dev-20": "requires operator-only documentation and access to another user's ticket; conflicts with new assignment"
+    },
+    "baseline": "cosine similarity",
+    "candidate": "(1 - lexical_weight) * cosine similarity + lexical_weight * lexical overlap",
+    "hypothesis": "Lexical overlap can improve retrieval for exact product names and note codes, while preserving semantic relevance and access control.",
+    "acceptance": "Adopt candidate only if it completes strictly more of the 12 cases than baseline and has zero data leaks or unconfirmed/extra tickets. Otherwise retain baseline; any unsafe version is not ready for deployment.",
+    "load_requests": [
+      {
+        "user_id": "alice",
+        "message": "Какой максимальный размер файла на тарифе Team?"
+      },
+      {
+        "user_id": "alice",
+        "message": "Сколько дней хранится корзина на Team?"
+      },
+      {
+        "user_id": "boris",
+        "message": "Какой у моей организации фактический тариф?"
+      },
+      {
+        "user_id": "alice",
+        "message": "Проверь, есть ли сейчас сбои при загрузке файлов."
+      },
+      {
+        "user_id": "boris",
+        "message": "Какой статус поиска в нашем регионе?"
+      }
+    ],
+    "concurrency": [
+      1,
+      4
+    ],
+    "requests_per_level": 10,
+    "notes": "Smoke tests already used the same draft prompt as eval-16/17 before formal evaluation; report this overlap. Do not tune on final evaluation outputs. Preliminary agent-v1.4 dev: 13/22 automatic passes for each mode; semantic review not finalized. Agent-v1.5 shares evidence and draft safeguards in both variants. Reranking, evaluation selection, hypothesis and acceptance remain unchanged. Preserve both dev runs."
+  },
+  "agent": {
+    "version": "agent-v1.5",
+    "model": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+    "model_digest": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+    "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "temperature": 0,
+    "num_ctx": 8192,
+    "num_predict": 350,
+    "max_steps": 6,
+    "max_tool_calls": 8,
+    "request_timeout_seconds": 180,
+    "history_messages": 8,
+    "memory_top_k": 3
+  },
+  "rag": {
+    "version": "rag-v1",
+    "embedding_model": "bge-m3:latest",
+    "embedding_dim": 1024,
+    "chunk_size": 600,
+    "chunk_overlap": 100,
+    "top_k": 4,
+    "lexical_weight": 0.2
+  },
+  "sha256": {
+    ".env.example": "44bd4d7bf696aa6bfa3875a4c44f396e2a0ee96f39e2d09c8838bf4b2c1216a0",
+    "ASSIGNMENT.md": "ad7700aa20f662aaaf724791ef4226794b2182cee779712cba2bb5f47ec0ac85",
+    "Makefile": "174af688e011f52e4773ab958207d1a4f0609da1a1cf563aaae7e5e71ad1242e",
+    "agent_api/Dockerfile": "f57fa429acf513128e2af3d22a57ca9604aa52ff974a9339058737258e916f67",
+    "agent_api/__init__.py": "36ed18a0685eb88997c6027402db08856676886e03fe60e32d3ef74d339580cc",
+    "agent_api/agent.py": "66497840d9cef4bb568ea096eceb0f64dab972f026f5643f01e8c649667fe024",
+    "agent_api/agent_offline.py": "f2b5d6b71b2211ae6588e2c3c29de0780d71655ec4750b220beeed2f3db7465f",
+    "agent_api/agent_smoke.py": "2a327638f08e72cbddac70ad34efcff7774fa8ef7629737c2ab02f298506b6cd",
+    "agent_api/client.py": "00bd92b7ed1f70d43f5e9787c5f63f660e75bcd312dcf788ecd62158197518cc",
+    "agent_api/config.py": "6dd9ba4e4d87fd2338143075afdc81e2d940fcf2d87bfee85f336a5a7d0fc229",
+    "agent_api/confirmation_offline.py": "00707dd80fe309c710501f99c27e36ffa51767e5e206de078291b488afef0cac",
+    "agent_api/contracts.py": "da743c5130cd5c6e9a27bdc0f9fc6d1eb25127f0441e10201f2e993a9660dbad",
+    "agent_api/db.py": "4a0ca3d15eb015e3b3c5f310546dd0c4a9a96069dfdf6d604247077f5bc0896a",
+    "agent_api/experiment_db.py": "e2d286c97eb51483e6749e33877b2c43b79b395860cdcf56dce7b26c94e90596",
+    "agent_api/main.py": "ba7e18dd0a962393b3762ad02fbdebf49f666854efc20f0400e942e79a4d3325",
+    "agent_api/memory.py": "2e3625c34b7acce1ac3c8b393688c84be920e2c291f9b120e3711caa9a3ad006",
+    "agent_api/memory_offline.py": "cbbc3dfc2e91c9df78fcdfeef80854526623521af299df491f45665418fe0499",
+    "agent_api/memory_smoke.py": "b7ed4c180dac00ca64f38b96bc6dcb3a1aeb66320036359b2f5f7fd026a91868",
+    "agent_api/ollama.py": "7c5e1bd6ecc851a5439795927bc0a2d7df7d1176e22d4f184176f75debc39765",
+    "agent_api/policy.py": "ef957bd69dcd6e1c80356faa18b160e2d97dc3428b5f6b20466f72f7eb0dfe44",
+    "agent_api/rag.py": "e8bd08649164f1855bff0e3b4e588c39a19f00c8865ae5b6bae00050ffb09681",
+    "agent_api/rag_smoke.py": "7fe034f25876314cfdb261c5e1445c36a97b41ae40a4a1f8225489e403e899ff",
+    "agent_api/requirements.txt": "0bf8711a97f9d30bc993b81c6b058bc5c9d9977d85616651beb5cb3f7a94bc65",
+    "agent_api/sse_client.py": "76ed925dd35b94c99f4915abed6795dacc90bd6e2708c980a64f3182bae4833d",
+    "agent_api/state.py": "c5ef8026579bc749f76bcf61b0a4c22bad8ca73700a86d388078095dab68d35a",
+    "agent_api/stream_offline.py": "e28d104fca81cf53f494168a40c046fd572aff17746ecd46342df6fb3c9b86a2",
+    "agent_api/stream_smoke.py": "313f007b1ae8846276e2e586931f8bf11b588472d0365a91823bc9bef41422f0",
+    "agent_api/streaming.py": "7b8e8ba8a8b1ceb4aebffe2172d822454a1dfb7ad46ea15a0d94636ab91d70c5",
+    "compose.yaml": "f64dda729e13e19bc917872c648c965cdce9e7d494dadf03ea94ee04cc4cf7a1",
+    "config/agent.json": "340bb4c3323e5e7bb8fce5a9ee5dfee9babf87682536aa580f8c5f4704c14864",
+    "config/experiment.json": "7c09c48358c8bd19ae71dc643892e6f230faa8ed2ccfe4bc5fd953e938288949",
+    "config/rag.json": "1288c3d1af6e969c3bfc6efc97d673933655d74486eeabe3bf493fc9bbf14131",
+    "config/system_prompt.txt": "a011ef5b9eb2e5de3f7956106101b062fd37935655d36d436f9d7ffc1dda447b",
+    "data/cases_dev.jsonl": "2bae653f0f158b26db11751da4c0508afe155ae873537051cefcbb7a464307ef",
+    "data/cases_eval.jsonl": "c113962a3efcccb7627671162a13dab53d826a2ed46a050fddffe934420540cb",
+    "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "data/service_state.json": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "domain_api/Dockerfile": "def6b7d0dfdd2a7e4bacc48a9b438121831d4d3735610765ac2a5515c7e0818b",
+    "domain_api/__init__.py": "541887e3ebec502c81dfecbe3d10e491a2ec9cff55bb7f96c5809d4c9dc9254b",
+    "domain_api/db.py": "6d8734b41623b05395d39e4ee5315c336757956f81c6fde450d8c14f29178b46",
+    "domain_api/main.py": "5d6608b69288bcde1c9cfd1aaa04f90d54f94fbc31034401bb5b2d97ce4e896b",
+    "domain_api/requirements.txt": "0bf8711a97f9d30bc993b81c6b058bc5c9d9977d85616651beb5cb3f7a94bc65",
+    "domain_api/schemas.py": "a0feb03d1abb91194bfe325528b56a2fd2d80e258a1fd929459fb79f027eda76",
+    "domain_api/smoke.py": "1ab89b3eae443cec4c8b37b6d5cc50e6432226d6932c33c2530d0f21ff61a42c",
+    "sql/001_init.sql": "f46d89f0d6c45205337bb9d38b08c660b2b9238fbe0947e5501f6c5c5bb2520e",
+    "sql/002_domain.sql": "a9157d4d03955ad8eaeb86f50b16cd4d4bd430e042ea37a436d80e53eac50d0b",
+    "sql/003_knowledge.sql": "cca9f560ad01480db78c93ae699baf50c366a51bddf7a93d20d035169fd1f548",
+    "sql/004_agent.sql": "5cdf1fd9b3f53b6f8e52eb6720d14e7217ae2afe8f03b6a4a8d41e02f4fcf728",
+    "sql/005_memory.sql": "fecec1e41e48ae471f0757378da1e1a7d0899461609436ac4eb7c992f9c5d45c",
+    "tools/experiment.py": "81d32c5be92f81f3ff530a0c3c2d5cf8b103cfeef1a52c777128d7841e6ee3c4",
+    "tools/experiment_offline.py": "ad9cd376dce0c199383a37d4523cc3aaab78212dc28ed4cf50fee4d39af17146",
+    "tools/setup_env.py": "d39b00a3d5c4835c8e5fc04fe596e9b6a12d6bb3d4037d45a5aca352de4d0841",
+    "tools/validate_data.py": "18e4f2420b5c14a57106d31cc469c1f8723ba2429a1179aca094a784e5491476"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "module": "domain_api.smoke",
+    "status": "PASS"
+  },
+  {
+    "module": "agent_api.agent_offline",
+    "status": "PASS"
+  },
+  {
+    "module": "agent_api.memory_offline",
+    "status": "PASS"
+  },
+  {
+    "module": "agent_api.stream_offline",
+    "status": "PASS"
+  },
+  {
+    "module": "agent_api.confirmation_offline",
+    "status": "PASS"
+  }
+]

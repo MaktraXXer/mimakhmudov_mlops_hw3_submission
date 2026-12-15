@@ -1,0 +1,9 @@
+{
+  "version": "rag-v1",
+  "embedding_model": "bge-m3:latest",
+  "embedding_dim": 1024,
+  "chunk_size": 600,
+  "chunk_overlap": 100,
+  "top_k": 4,
+  "lexical_weight": 0.2
+}

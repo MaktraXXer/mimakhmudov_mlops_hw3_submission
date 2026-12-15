@@ -1,0 +1,10 @@
+{
+  "rag_answer": {
+    "mode": "baseline",
+    "case_id": "eval-01"
+  },
+  "ticket_recovery": {
+    "mode": "baseline",
+    "case_id": "eval-17"
+  }
+}

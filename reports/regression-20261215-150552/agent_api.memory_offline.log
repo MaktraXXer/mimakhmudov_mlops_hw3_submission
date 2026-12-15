@@ -1,0 +1,11 @@
+test_empty_memory_skips_embedding (__main__.MemoryContracts.test_empty_memory_skips_embedding) ... ok
+test_model_receives_memory_as_data (__main__.MemoryContracts.test_model_receives_memory_as_data) ... ok
+test_strict_payload (__main__.MemoryContracts.test_strict_payload) ... ok
+test_vector_shape (__main__.MemoryContracts.test_vector_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+PASS memory DB isolation (fake embeddings)
+PASS memory update and stale-vector deletion (fake embeddings)

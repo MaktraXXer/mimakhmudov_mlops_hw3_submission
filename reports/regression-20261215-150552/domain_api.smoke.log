@@ -1,0 +1,8 @@
+PASS accounts: alice=Team, boris=Business
+PASS live service status and service-ID validation
+PASS own ticket; same-tenant and foreign-tenant tickets denied
+PASS controlled response loss: RemoteProtocolError
+PASS idempotency: T-26f6800cb86e49808493b45285299ede; rows=1; changed content denied
+Domain tables and fixtures initialized (existing rows preserved).
+PASS reseed preserves newly created ticket
+Synthetic test ticket preserved: T-26f6800cb86e49808493b45285299ede
